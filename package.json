@@ -1,0 +1,35 @@
+{
+  "name": "decodify",
+  "private": true,
+  "version": "1.4.0",
+  "type": "module",
+  "description": "Decodify: The Frozen Signal. A Phaser 3 + TypeScript winter platformer with Bit Flip puzzles, cipher shards and an optional AI Oracle, built for the Decode December Online Preliminary Hackathon.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "validate": "tsx scripts/validate-levels.ts",
+    "check": "tsx scripts/verify-submission.ts",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@fontsource/pixelify-sans": "^5.3.1",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "2-4",
+  "world": 2,
+  "name": "Kernel Core",
+  "theme": "glitch",
+  "story": "The corrupted core that froze the signal. Decode it.",
+  "difficulty": 4,
+  "par": 70,
+  "playerStart": {
+    "x": 4,
+    "y": 14
+  },
+  "legend": {
+    "#": "solid",
+    "=": "oneway",
+    "^": "spike",
+    "S": "spring",
+    "0": "bit0",
+    "1": "bit1"
+  },
+  "hint": "Boss! The Kernel's shield matches one bit. Flip to the OTHER bit, then stomp it while it's stunned after a slam. Jump the shockwaves.",
+  "hints": [
+    "Watch the glyph above the Kernel: flip until the ring breaks into dashes, then stomp.",
+    "The pink column shows where it will slam. Step out, then jump the two shockwaves.",
+    "Its shield swaps bit after every slam, so you have to flip every round."
+  ],
+  "map": [
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "#...........======...........#",
+    "#............................#",
+    "#..00000..............11111..#",
+    "#............................#",
+    "#............................#",
+    "#............................#",
+    "##############################",
+    "##############################"
+  ],
+  "objects": [
+    {
+      "type": "npc.keeper",
+      "x": 1,
+      "y": 14,
+      "name": "Mira",
+      "role": "archivist of the frozen signal",
+      "oracle": true,
+      "lines": [
+        "That's the Kernel. Its shield is one bit.",
+        "Flip to the OTHER bit to drop the shield.",
+        "Stomp it while it is stunned. Jump the waves!"
+      ]
+    },
+    {
+      "type": "boss.kernel",
+      "x": 15,
+      "y": 6,
+      "minX": 3,
+      "maxX": 26
+    },
+    {
+      "type": "goal",
+      "x": 15,
+      "y": 14,
+      "sealed": true
+    },
+    {
+      "type": "shard",
+      "x": 5,
+      "y": 9,
+      "letter": "L"
+    },
+    {
+      "type": "shard",
+      "x": 24,
+      "y": 9,
+      "letter": "I"
+    },
+    {
+      "type": "shard",
+      "x": 14,
+      "y": 7,
+      "letter": "N"
+    },
+    {
+      "type": "shard",
+      "x": 10,
+      "y": 12,
+      "letter": "K"
+    },
+    {
+      "type": "coin",
+      "x": 4,
+      "y": 10
+    },
+    {
+      "type": "coin",
+      "x": 6,
+      "y": 10
+    },
+    {
+      "type": "coin",
+      "x": 23,
+      "y": 10
+    },
+    {
+      "type": "coin",
+      "x": 25,
+      "y": 10
+    },
+    {
+      "type": "coin",
+      "x": 13,
+      "y": 8
+    },
+    {
+      "type": "coin",
+      "x": 16,
+      "y": 8
+    }
+  ]
+}

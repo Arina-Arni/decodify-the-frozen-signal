@@ -1,0 +1,255 @@
+{
+  "id": "2-3",
+  "world": 2,
+  "name": "Signal Tower",
+  "theme": "aurora",
+  "story": "Climb the tower and thaw the frozen signal.",
+  "difficulty": 4,
+  "par": 80,
+  "playerStart": {
+    "x": 3,
+    "y": 35
+  },
+  "legend": {
+    "#": "solid",
+    "=": "oneway",
+    "^": "spike",
+    "S": "spring",
+    "0": "bit0",
+    "1": "bit1"
+  },
+  "hint": "Climb! Every ledge is three tiles up: hold jump. Plan which bit you need before you leap.",
+  "hints": [
+    "Hold the jump button for full height: every ledge here needs it.",
+    "From the 0-ledge, jump first and flip to 1 in mid-air to land on the 1-ledge.",
+    "Hold jump as you land on the spring: it launches you up through the one-way ledge. Flip back to 0 before the left 0-ledge.",
+    "The summit firewall opens from Terminal B on the top 1-ledge. Hack it before you cross.",
+    "On the checkpoint ledge a cyan phase walker is only real in bit 0. Flip to 0 there carefully: it becomes solid and dangerous."
+  ],
+  "map": [
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#.............11111111..############",
+    "#..................................#",
+    "#..................................#",
+    "#....0000000.......................#",
+    "#..................................#",
+    "#..................................#",
+    "#............=======...............#",
+    "#..................................#",
+    "#..................................#",
+    "#....................========......#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#........................S.........#",
+    "#.......................############",
+    "#..................................#",
+    "#..................................#",
+    "#..............1111111.............#",
+    "#..................................#",
+    "#..................................#",
+    "#....00000000......................#",
+    "#..................................#",
+    "#.................^^...............#",
+    "#.............##########...........#",
+    "#..................................#",
+    "#..................................#",
+    "#.........................=========#",
+    "#..................................#",
+    "#..................................#",
+    "####################################",
+    "####################################"
+  ],
+  "objects": [
+    {
+      "type": "npc.keeper",
+      "x": 6,
+      "y": 35,
+      "name": "Lumen",
+      "role": "keeper of the signal tower",
+      "oracle": true,
+      "lines": [
+        "The frozen signal is at the top.",
+        "Every ledge is three tiles. Hold jump.",
+        "Plan your bit before you leap."
+      ]
+    },
+    {
+      "type": "enemy.walker",
+      "x": 16,
+      "y": 35
+    },
+    {
+      "type": "coin",
+      "x": 9,
+      "y": 35
+    },
+    {
+      "type": "coin",
+      "x": 10,
+      "y": 35
+    },
+    {
+      "type": "coin",
+      "x": 11,
+      "y": 35
+    },
+    {
+      "type": "coin",
+      "x": 28,
+      "y": 32
+    },
+    {
+      "type": "coin",
+      "x": 30,
+      "y": 32
+    },
+    {
+      "type": "coin",
+      "x": 32,
+      "y": 32
+    },
+    {
+      "type": "shard",
+      "x": 19,
+      "y": 28,
+      "letter": "A"
+    },
+    {
+      "type": "coin",
+      "x": 16,
+      "y": 29
+    },
+    {
+      "type": "coin",
+      "x": 17,
+      "y": 29
+    },
+    {
+      "type": "coin",
+      "x": 7,
+      "y": 26
+    },
+    {
+      "type": "coin",
+      "x": 8,
+      "y": 26
+    },
+    {
+      "type": "coin",
+      "x": 9,
+      "y": 26
+    },
+    {
+      "type": "shard",
+      "x": 18,
+      "y": 22,
+      "letter": "U"
+    },
+    {
+      "type": "enemy.walker",
+      "x": 30,
+      "y": 20
+    },
+    {
+      "type": "checkpoint",
+      "x": 33,
+      "y": 20
+    },
+    {
+      "type": "shard",
+      "x": 25,
+      "y": 13,
+      "letter": "R"
+    },
+    {
+      "type": "checkpoint",
+      "x": 27,
+      "y": 14
+    },
+    {
+      "type": "hazard.laser",
+      "x": 16,
+      "y": 7,
+      "length": 5,
+      "on": 1100,
+      "off": 1700
+    },
+    {
+      "type": "coin",
+      "x": 14,
+      "y": 11
+    },
+    {
+      "type": "coin",
+      "x": 18,
+      "y": 11
+    },
+    {
+      "type": "coin",
+      "x": 6,
+      "y": 8
+    },
+    {
+      "type": "coin",
+      "x": 7,
+      "y": 8
+    },
+    {
+      "type": "coin",
+      "x": 8,
+      "y": 8
+    },
+    {
+      "type": "shard",
+      "x": 17,
+      "y": 3,
+      "letter": "A"
+    },
+    {
+      "type": "enemy.glitch",
+      "x": 27,
+      "y": 5,
+      "hop": 2,
+      "interval": 2400
+    },
+    {
+      "type": "goal",
+      "x": 32,
+      "y": 5
+    },
+    {
+      "type": "terminal",
+      "x": 20,
+      "y": 5,
+      "link": "B"
+    },
+    {
+      "type": "firewall",
+      "x": 29,
+      "y": 5,
+      "height": 5,
+      "link": "B"
+    },
+    {
+      "type": "enemy.walker",
+      "x": 27,
+      "y": 20,
+      "bit": 0
+    },
+    {
+      "type": "hazard.laser",
+      "x": 29,
+      "y": 16,
+      "length": 5,
+      "on": 1000,
+      "off": 1600
+    }
+  ]
+}
